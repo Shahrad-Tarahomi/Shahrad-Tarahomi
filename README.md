@@ -12,9 +12,23 @@
 - Building practical AI-powered applications
 - Improving my problem-solving and algorithmic thinking
 
-## 🛠️ Languages & Tools
+## 🛠️ Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=python,c,cs,dotnet,mysql,git,github,vscode,visualstudio)
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=c,cs,python)
+
+**Frameworks & Technologies**
+
+![Frameworks](https://skillicons.dev/icons?i=dotnet)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=sqlserver)
+
+**Tools & Platforms**
+
+![Tools](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)
 
 ## 📂 Featured Projects
 
