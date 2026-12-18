@@ -15,7 +15,7 @@
 
 ## 🛠️ Languages & Tools
 
-![Skills](https://skillicons.dev/icons?i=python,c,git,github,vscode)
+![Skills](https://skillicons.dev/icons?i=python,c,cs,dotnet,mysql,git,github,vscode,visualstudio)
 
 ## 📂 Featured Projects
 
