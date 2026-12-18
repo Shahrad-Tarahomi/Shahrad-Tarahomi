@@ -36,6 +36,7 @@
 |---------|------------|
 | [AI Dictionary](https://github.com/Shahrad-Tarahomi/Ai-Dictionary) | Python |
 | [AI Chatbot](https://github.com/Shahrad-Tarahomi/Ai-Chatbot) | Python |
+| [AI STT](https://github.com/Shahrad-Tarahomi/Ai-STT) |Java Script |
 
 ## 🤝 Connect With Me
 
