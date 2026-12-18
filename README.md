@@ -1,4 +1,4 @@
-# Hey, I'm Shahrad 👋
+# Hey, I'm Shahrad 
 
 🎓 Computer Engineering Student at Amirkabir University of Technology
 
