@@ -8,7 +8,6 @@
 
 ## 🚀 About Me
 
-- Currently learning C and Python
 - Exploring Artificial Intelligence and Machine Learning
 - Building practical AI-powered applications
 - Improving my problem-solving and algorithmic thinking
@@ -23,13 +22,6 @@
 |---------|------------|
 | [AI Dictionary](https://github.com/Shahrad-Tarahomi/Ai-Dictionary) | Python |
 | [AI Chatbot](https://github.com/Shahrad-Tarahomi/Ai-Chatbot) | Python |
-
-## 📚 Currently Learning
-
-- Data Structures & Algorithms
-- C Programming
-- Python Development
-- Speech Recognition
 
 ## 🤝 Connect With Me
 
