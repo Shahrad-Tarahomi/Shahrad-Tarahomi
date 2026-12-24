@@ -2,7 +2,7 @@
 
 🎓 Computer Engineering Student at Amirkabir University of Technology
 
-🤖 Interested in Artificial Intelligence and Software Engineering
+ Interested in Artificial Intelligence and Software Engineering
 
 📍 Tehran, Iran
 
@@ -40,7 +40,7 @@
 | [StudyPilot-Agent](https://github.com/Shahrad-Tarahomi/StudyPilot-Agent) |Python |
 
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/shahradti/)
 
