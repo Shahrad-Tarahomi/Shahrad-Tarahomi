@@ -6,29 +6,10 @@
 
 📍 Tehran, Iran
 
-## 🚀 About Me
-
 - Exploring Artificial Intelligence and Machine Learning
 - Building practical AI-powered applications
 - Improving my problem-solving and algorithmic thinking
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Languages](https://skillicons.dev/icons?i=c,cs,python)
-
-**Frameworks & Technologies**
-
-![Frameworks](https://skillicons.dev/icons?i=dotnet)
-
-**Database**
-
-![Database](https://skillicons.dev/icons?i=sqlserver)
-
-**Tools & Platforms**
-
-![Tools](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)
 
 ## 📂 Featured Projects
 
@@ -39,7 +20,6 @@
 | [AI Dictionary](https://github.com/Shahrad-Tarahomi/Ai-Dictionary) 
 | [AI Chatbot](https://github.com/Shahrad-Tarahomi/Ai-Chatbot)
 | [AI STT](https://github.com/Shahrad-Tarahomi/Ai-STT) 
-
 
 
 ##  Connect With Me
